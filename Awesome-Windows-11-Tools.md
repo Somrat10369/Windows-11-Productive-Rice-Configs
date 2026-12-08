@@ -239,6 +239,7 @@
 | **Obsidian** | Local-first, Markdown-based knowledge management. Bidirectional links, graph view, plugin ecosystem. | [obsidian.md](https://obsidian.md/download) |
 | **Flow Launcher** | Open-source app launcher for Windows — plugins for Everything search, calculator, shell commands. | [flowlauncher.com](https://www.flowlauncher.com/) |
 | **Ear Trumpet** | Per-app audio volume mixer for Windows with a modern UI. Replaces the buried Windows Sound Mixer. | [eartrumpet.app](https://eartrumpet.app/) |
+| **Klakk** | Plays mechanical keyboard sounds in Windows apps as you type. Three-day trial from first launch, then US$6.99 once for Windows plus applicable tax. | [tryklakk.com](https://tryklakk.com/en/download/#website-windows) |
 | **Nilesoft Shell** | Powerful context menu extender for Windows File Explorer. SVG icons, nested menus, scripted commands. | [nilesoft.org](https://nilesoft.org/download) |
 | **Stirling PDF** | Self-hosted web app for PDF operations — split, merge, compress, convert, annotate, OCR. Offline-capable. | [github.com/Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF/releases/latest) |
 | **Neat Download Manager** | Free download manager with multi-threading, browser integration, and scheduler. | [neatdownloadmanager.com](https://www.neatdownloadmanager.com/index.php/en/) |
