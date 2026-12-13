@@ -1,4 +1,6 @@
-![Vivaldi](Assets/logo.png)
+<p align="center">
+  <img src="Assets/logo.png" alt="Vivaldi" width="200">
+</p>   
 
 # Vivaldi Configuration
 
