@@ -103,29 +103,25 @@ Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) 
 
 ## License
 
-See [LICENCE](LICENCE). Individual applications, themes, fonts, and third-party assets may have their own licenses; check the relevant upstream projects before redistributing them.
+See [LICENCE](LICENCE). Individual applications, themes, fonts, and third-party assets may have their own licenses
 
 ---
-## ⭐ Show Some Love
-
-If you enjoy this collection, consider leaving a **star**. It helps others discover it and motivates adding more!
 
 <div align="center">
-
+ 
+## ⭐⭐⭐⭐⭐
 [![Star this repo](https://img.shields.io/badge/⭐%20Star%20this%20repo-1a1a2e?style=for-the-badge&logo=github&logoColor=f5c518)](https://github.com/Somrat10369/Windows-11-Productive-Rice-Configs)
 
 </div>
-
-<p align="center">
-
+ 
+<div align="center">
+ 
 [![Star History Chart](https://app.repohistory.com/api/svg?repo=Somrat10369/Windows-11-Productive-Rice-Configs&type=Timeline&background=0D1117&color=62f888)](https://app.repohistory.com/star-history)
 
-</p>
-<p align="center">
   <picture>
     <source srcset="https://raw.githubusercontent.com/nordtheme/assets/main/static/images/elements/separators/iceberg/footer/dark/spaced.svg?sanitize=true" width="100%" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
     <source srcset="https://raw.githubusercontent.com/nordtheme/assets/main/static/images/elements/separators/iceberg/footer/light/spaced.svg?sanitize=true" width="100%" media="(prefers-color-scheme: dark)" />
     <img src="https://raw.githubusercontent.com/nordtheme/assets/main/static/images/elements/separators/iceberg/footer/dark/spaced.svg?sanitize=true" width="100%" />
   </picture>
-</p>
+</div>
 
