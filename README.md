@@ -1,5 +1,7 @@
 <div align = "center">
 
+# Windows Productive Rice Configs
+
 ![alt text](Assets/Readme.gif)
 
 </div>
